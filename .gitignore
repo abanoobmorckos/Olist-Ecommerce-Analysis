@@ -1,0 +1,7 @@
+# Data (download separately, never committed)
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
