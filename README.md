@@ -92,6 +92,8 @@ It runs in under a minute on a normal laptop and needs no GPU.
 
 ## Dashboard
 
+![Dashboard](docs/dashboard.png)
+
 An interactive Streamlit dashboard reads `data/olist.db` (read-only) and reuses the queries in `sql/`:
 
 - KPI row: delivered orders, revenue, average order value, % delivered late, average review score
