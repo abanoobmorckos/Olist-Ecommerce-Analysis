@@ -1,0 +1,8 @@
+segment,customers,customers_pct,avg_recency_days,avg_orders,avg_spent,revenue_pct
+New high-value,14413,15.4,91.0,1.0,302.1,28.2
+High-value at risk,13780,14.8,393.0,1.0,307.76,27.5
+Need attention,18070,19.4,219.0,1.0,151.41,17.7
+Hibernating,22568,24.2,395.0,1.0,72.69,10.6
+New low-value,21726,23.3,89.0,1.0,72.9,10.3
+"Loyal (repeat, recent)",1805,1.9,131.0,2.13,316.62,3.7
+"Repeat, lapsing",996,1.1,381.0,2.08,293.87,1.9

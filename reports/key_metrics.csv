@@ -1,0 +1,15 @@
+metric,value
+revenue_jan2017_aug2018,15373120.01
+orders_jan2017_aug2018,96211
+avg_order_value,159.79
+revenue_growth_jan_aug_2018_vs_2017_pct,143.36
+peak_month,2017-11
+peak_month_revenue,1153364.2
+late_delivery_pct_all,6.8
+avg_delivery_days_all,12.6
+avg_review_on_time,4.29
+avg_review_late,2.27
+low_score_pct_on_time,9.26
+low_score_pct_late,62.38
+repeat_customer_pct,3.0
+credit_card_value_share_pct,78.5
