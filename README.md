@@ -53,6 +53,8 @@ The full write-up with charts and 3 business recommendations is in [reports/find
 │   ├── load_data.py        # CSV files -> SQLite (data/olist.db), dates parsed, indexes added
 │   └── run_queries.py      # runs every sql/*.sql file and saves reports/<name>.csv
 ├── sql/                    # one file per business question, each with a comment
+├── app/
+│   └── dashboard.py        # Streamlit dashboard
 ├── analysis/
 │   └── olist_analysis.py   # charts (reports/figures/*.png) and reports/key_metrics.csv
 ├── reports/
@@ -87,6 +89,23 @@ python analysis/olist_analysis.py # charts + key metrics
 ```
 
 It runs in under a minute on a normal laptop and needs no GPU.
+
+## Dashboard
+
+An interactive Streamlit dashboard reads `data/olist.db` (read-only) and reuses the queries in `sql/`:
+
+- KPI row: delivered orders, revenue, average order value, % delivered late, average review score
+- Monthly revenue with a purchase-month range filter (the KPIs follow the same filter)
+- Average review score by delivery delay (the key finding)
+- Late-delivery % by state, with a minimum-orders filter
+- Top 10 categories by revenue
+- RFM customer segment table
+
+```bash
+streamlit run app/dashboard.py
+```
+
+Then open http://localhost:8501. With the full date range, the KPIs match the SQL results in `reports/`: 96,211 orders, BRL 15.37M revenue, BRL 159.79 average order value, 6.8% late, average review 4.16.
 
 ## Limitations
 
